@@ -1,0 +1,6 @@
+{
+  "name": "Vortex Game",
+  "description": "Vortex Game is a premium online sandbox introducing technical analysis of gaming culture, postural safety alignments, and artistic design constraints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
